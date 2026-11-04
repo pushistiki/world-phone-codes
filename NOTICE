@@ -1,0 +1,4 @@
+world-phone-codes
+Derived from Google libphonenumber (https://github.com/google/libphonenumber),
+Copyright (C) Google Inc., licensed under the Apache License 2.0.
+Conversion, grouping of places and operators, and German and Russian names: prefixkit.com.
