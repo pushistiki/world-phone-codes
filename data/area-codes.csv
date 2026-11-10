@@ -6641,7 +6641,6 @@ BQ,599,4163,Saba
 BR,55,11,São Paulo
 BR,55,11,São Paulo - SP
 BR,55,11,Guarulhos - SP
-BR,55,11,Salvador - BA
 BR,55,11,Osasco - SP
 BR,55,11,Diadema - SP
 BR,55,11,São Bernardo do Campo - SP
@@ -7290,9 +7289,7 @@ BR,55,18,Marabá Paulista - SP
 BR,55,18,Taciba - SP
 BR,55,18,João Ramalho - SP
 BR,55,18,Estrela do Norte - SP
-BR,55,19,São Paulo - SP
 BR,55,19,Campinas - SP
-BR,55,19,Ribeirão Preto - SP
 BR,55,19,Piracicaba - SP
 BR,55,19,Limeira - SP
 BR,55,19,Americana - SP
@@ -7396,7 +7393,6 @@ BR,55,21,Rio Bonito - RJ
 BR,55,21,Tanguá - RJ
 BR,55,21,Rio das Ostras - RJ
 BR,55,21,Belford Roxo - RJ
-BR,55,21,Macaé - RJ
 BR,55,22,Rio de Janeiro
 BR,55,22,Nova Friburgo - RJ
 BR,55,22,Campos dos Goytacazes - RJ
@@ -7437,7 +7433,6 @@ BR,55,22,Italva - RJ
 BR,55,22,Cardoso Moreira - RJ
 BR,55,22,São Francisco de Paula - RJ
 BR,55,22,Campos dos Goitacazes - RJ
-BR,55,22,Vila Velha - ES
 BR,55,22,Boaventura - RJ
 BR,55,22,Laje do Muriaé - RJ
 BR,55,22,Bom Jesus do Itabapoana - RJ
@@ -7456,7 +7451,6 @@ BR,55,22,Aperibé - RJ
 BR,55,22,São João do Paraíso - RJ
 BR,55,22,São José de Ubá - RJ
 BR,55,24,Rio de Janeiro
-BR,55,24,Nova Friburgo - RJ
 BR,55,24,Petrópolis - RJ
 BR,55,24,Volta Redonda - RJ
 BR,55,24,Angra dos Reis - RJ
@@ -7706,7 +7700,6 @@ BR,55,31,Teixeiras - MG
 BR,55,31,Pedra do Anta - MG
 BR,55,31,São Miguel do Anta - MG
 BR,55,31,Cajuri - MG
-BR,55,32,Minas Gerais
 BR,55,32,Juiz de Fora - MG
 BR,55,32,Ubá - MG
 BR,55,32,Barbacena - MG
@@ -7829,7 +7822,6 @@ BR,55,32,Tombos - MG
 BR,55,32,Miradouro - MG
 BR,55,32,São Francisco do Glória - MG
 BR,55,32,Vieiras - MG
-BR,55,33,Minas Gerais
 BR,55,33,Governador Valadares - MG
 BR,55,33,Perpétuo Socorro - MG
 BR,55,33,Santana do Paraíso - MG
@@ -7969,8 +7961,6 @@ BR,55,33,Medina - MG
 BR,55,33,Cachoeira de Pajeú - MG
 BR,55,33,Águas Vermelhas - MG
 BR,55,33,Minas Novas - MG
-BR,55,34,Minas Gerais
-BR,55,34,Contagem - MG
 BR,55,34,Uberlândia - MG
 BR,55,34,Patos de Minas - MG
 BR,55,34,Araguari - MG
@@ -8040,7 +8030,6 @@ BR,55,34,Carmo do Paranaíba - MG
 BR,55,34,Tiros - MG
 BR,55,34,Rio Paranaíba - MG
 BR,55,34,Arapuá - MG
-BR,55,35,Minas Gerais
 BR,55,35,Três Corações - MG
 BR,55,35,Pouso Alegre - MG
 BR,55,35,Nazareno - MG
@@ -8199,7 +8188,6 @@ BR,55,35,Perdões - MG
 BR,55,35,Cana Verde - MG
 BR,55,35,Santana do Jacaré - MG
 BR,55,35,Ribeirão Vermelho - MG
-BR,55,37,Minas Gerais
 BR,55,37,Itaguara - MG
 BR,55,37,Divinópolis - MG
 BR,55,37,Itaúna - MG
@@ -8260,7 +8248,6 @@ BR,55,37,Biquinhas - MG
 BR,55,37,Dores do Indaiá - MG
 BR,55,37,Estrela do Indaiá - MG
 BR,55,37,Morada Nova de Minas - MG
-BR,55,38,Minas Gerais
 BR,55,38,Morada Nova de Minas - MG
 BR,55,38,Montes Claros - MG
 BR,55,38,Unaí - MG
@@ -8357,7 +8344,6 @@ BR,55,38,Novorizonte - MG
 BR,55,38,Taiobeiras - MG
 BR,55,41,Paraná
 BR,55,41,Curitiba - PR
-BR,55,41,Belo Horizonte - MG
 BR,55,41,Paranaguá - PR
 BR,55,41,Araucária - PR
 BR,55,41,Campo Largo - PR
@@ -8404,7 +8390,6 @@ BR,55,41,Curitiba
 BR,55,42,Paraná
 BR,55,42,Ponta Grossa - PR
 BR,55,42,Guarapuava - PR
-BR,55,42,Maceió - AL
 BR,55,42,Castro - PR
 BR,55,42,Irati - PR
 BR,55,42,Telêmaco Borba - PR
@@ -8927,7 +8912,6 @@ BR,55,47,Major Vieira - SC
 BR,55,47,São Miguel da Serra - SC
 BR,55,48,Santa Catarina
 BR,55,48,Florianópolis - SC
-BR,55,48,Balneário Camboriú - SC
 BR,55,48,Criciúma - SC
 BR,55,48,São João Batista - SC
 BR,55,48,Palhoça - SC
@@ -9302,10 +9286,8 @@ BR,55,51,Pinheiral - RS
 BR,55,51,Progresso - RS
 BR,55,51,Boqueirão do Leão - RS
 BR,55,51,Costão - RS
-BR,55,53,Rio Grande do Sul
 BR,55,53,Pelotas - RS
 BR,55,53,Rio Grande - RS
-BR,55,53,Santa Maria - RS
 BR,55,53,Portão - RS
 BR,55,53,Morro Redondo - RS
 BR,55,53,Povo Novo - RS
@@ -9331,7 +9313,6 @@ BR,55,53,Chuí - RS
 BR,55,53,Herval - RS
 BR,55,53,Capão do Leão - RS
 BR,55,53,Pedras Altas - RS
-BR,55,54,Rio Grande do Sul
 BR,55,54,Caxias do Sul - RS
 BR,55,54,Passo Fundo - RS
 BR,55,54,Bento Gonçalves - RS
@@ -9475,7 +9456,6 @@ BR,55,54,André da Rocha - RS
 BR,55,54,Muitos Capões - RS
 BR,55,54,Rio dos Índios - RS
 BR,55,54,Capão Bonito do Sul - RS
-BR,55,55,Rio Grande do Sul
 BR,55,55,Santa Maria - RS
 BR,55,55,Uruguaiana - RS
 BR,55,55,Santo Ângelo - RS
@@ -9620,7 +9600,6 @@ BR,55,55,Novo Tiradentes - RS
 BR,55,55,Rodeio Bonito - RS
 BR,55,55,Dona Otília - RS
 BR,55,61,Federal District
-BR,55,61,Belo Horizonte - MG
 BR,55,61,Brasília - DF
 BR,55,61,Ceilândia - DF
 BR,55,61,Taguatinga - DF
@@ -10043,7 +10022,6 @@ BR,55,65,Porto Estrela - MT
 BR,55,65,São José do Rio Claro - MT
 BR,55,65,Campos de Júlio - MT
 BR,55,65,Alto Paraguai - MT
-BR,55,65,Rondonópolis - MT
 BR,55,65,Itiquira - MT
 BR,55,65,Ouro Branco (Antiga Raposolândia) - MT
 BR,55,65,Santa Rita do Trivelato - MT
@@ -10337,7 +10315,6 @@ BR,55,69,Costa Marques - RO
 BR,55,69,São Domingos - RO
 BR,55,71,Bahia
 BR,55,71,Salvador - BA
-BR,55,71,Feira de Santana - BA
 BR,55,71,Lauro de Freitas - BA
 BR,55,71,Camaçari - BA
 BR,55,71,Simões Filho - BA
@@ -10691,7 +10668,6 @@ BR,55,75,Serra Preta - BA
 BR,55,75,Santa Brígida - BA
 BR,55,77,Bahia
 BR,55,77,Vitória da Conquista - BA
-BR,55,77,Recife - PE
 BR,55,77,Barreiras - BA
 BR,55,77,Itapetinga - BA
 BR,55,77,Brumado - BA
@@ -11452,7 +11428,6 @@ BR,55,84,Lagoa de Velhos - RN
 BR,55,84,Caiçara do Norte - RN
 BR,55,84,Parazinho - RN
 BR,55,85,Ceará
-BR,55,85,São Paulo - SP
 BR,55,85,Fortaleza - CE
 BR,55,85,Caucaia - CE
 BR,55,85,Maracanaú - CE
@@ -21246,10 +21221,8 @@ ES,34,865,Alicante
 ES,34,866,Alicante
 ES,34,867,Albacete
 ES,34,868,Murcia
-ES,34,869,Cuenca
 ES,34,871,Balearic Islands
 ES,34,872,Girona
-ES,34,873,Lleida
 ES,34,874,Huesca
 ES,34,875,Soria
 ES,34,876,Zaragoza
@@ -31367,10 +31340,8 @@ LU,352,24,Lintgen/Mersch/Steinfort
 LU,352,24,Soleuvre/Differdange
 LU,352,24,Grevenmacher-sur-Moselle
 LU,352,24,Ettelbruck/Reckange-sur-Mess
-LU,352,25,Luxembourg
 LU,352,26,Luxembourg City
 LU,352,26,Mondorf-les-Bains/Bascharage/Noerdange/Remich
-LU,352,26,Luxembourg
 LU,352,26,Luxembourg/Kockelscheuer
 LU,352,26,Capellen/Kehlen
 LU,352,26,Bertrange/Mamer/Munsbach/Strassen
@@ -31419,7 +31390,6 @@ LU,352,26,Grevenmacher-sur-Moselle
 LU,352,26,Ettelbruck/Reckange-sur-Mess
 LU,352,27,Luxembourg City
 LU,352,27,Mondorf-les-Bains/Bascharage/Noerdange/Remich
-LU,352,27,Luxembourg
 LU,352,27,Luxembourg/Kockelscheuer
 LU,352,27,Capellen/Kehlen
 LU,352,27,Bertrange/Mamer/Munsbach/Strassen
@@ -31761,7 +31731,6 @@ ML,223,44,Bamako
 MM,95,1,Yangon
 MM,95,1,Bahan
 MM,95,1,Bayintnaung
-MM,95,2,Yangon
 MM,95,2,Amarapura
 MM,95,2,Mandalay
 MM,95,2,Mingalar Mandalay
@@ -31813,7 +31782,6 @@ MM,95,82,Tantyan
 MM,95,82,Manton
 MM,95,82,Shan (North)
 MM,95,83,Loikaw
-MM,95,85,Yangon
 MM,95,85,Pyinoolwin
 MM,95,85,Padaythar Myothit
 MM,95,85,Ohn Chaw
@@ -32765,7 +32733,6 @@ NL,31,597,Winschoten
 NL,31,598,Veendam
 NL,31,599,Stadskanaal
 NO,47,21,Oslo
-NO,47,22,Oslo
 NO,47,23,Oslo
 NO,47,24,Oslo
 NO,47,31,Buskerud
@@ -35134,7 +35101,6 @@ US,1,208,"Kamiah, ID"
 US,1,208,"Eagle, ID"
 US,1,208,"Cottonwood, ID"
 US,1,208,"Grangeville, ID"
-US,1,209,California
 US,1,209,"Stockton, CA"
 US,1,209,"Modesto, CA"
 US,1,209,"Tracy, CA"
@@ -35181,18 +35147,12 @@ US,1,209,"Groveland, CA"
 US,1,209,"Jamestown, CA"
 US,1,210,"San Antonio, TX"
 US,1,212,"New York, NY"
-US,1,213,"Los Angeles, CA"
-US,1,214,Texas
 US,1,214,"Dallas, TX"
 US,1,214,"Irving, TX"
-US,1,214,"Lewisville, TX"
 US,1,214,"Allen, TX"
 US,1,214,"Frisco, TX"
-US,1,214,"Plano, TX"
-US,1,214,"Carrollton, TX"
 US,1,214,"McKinney, TX"
 US,1,214,"Rowlett, TX"
-US,1,214,"Garland, TX"
 US,1,214,"Rockwall, TX"
 US,1,214,"West Spring Creek Parkway, Plano, TX"
 US,1,215,Pennsylvania
@@ -35405,7 +35365,6 @@ US,1,220,Ohio
 US,1,223,Pennsylvania
 US,1,224,Illinois
 US,1,224,"North Chicago, IL"
-US,1,224,"Schaumburg, IL"
 US,1,225,Louisiana
 US,1,225,"Baton Rouge, LA"
 US,1,225,"Greensburg, LA"
@@ -35528,7 +35487,6 @@ US,1,231,"Whitehall, MI"
 US,1,231,"Fremont, MI"
 US,1,231,"Howard City, MI"
 US,1,234,Ohio
-US,1,234,"Akron, OH"
 US,1,235,Missouri
 US,1,239,Florida
 US,1,239,"Naples, FL"
@@ -35541,12 +35499,9 @@ US,1,239,"Sanibel, FL"
 US,1,239,"Fort Myers Beach, FL"
 US,1,239,"Immokalee, FL"
 US,1,240,Maryland
-US,1,240,"Hagerstown, MD"
 US,1,240,"Rockville, MD"
 US,1,240,"Cumberland, MD"
 US,1,240,"Frederick, MD"
-US,1,240,"Laurel, MD"
-US,1,240,"Gaithersburg, MD"
 US,1,240,"Germantown, MD"
 US,1,240,"Joint Base Andrews Naval Air Facility, MD"
 US,1,248,Michigan
@@ -35673,7 +35628,6 @@ US,1,253,"Roy, WA"
 US,1,253,"Bonney Lake, WA"
 US,1,253,"Sumner, WA"
 US,1,253,"Fife, WA"
-US,1,254,Texas
 US,1,254,"Waco, TX"
 US,1,254,"Killeen, TX"
 US,1,254,"Temple, TX"
@@ -36014,8 +35968,6 @@ US,1,276,"Grundy, VA"
 US,1,276,"Meadowview, VA"
 US,1,276,"Ridgeway, VA"
 US,1,276,"Tazewell, VA"
-US,1,279,California
-US,1,281,Texas
 US,1,281,"Houston, TX"
 US,1,281,"Baytown, TX"
 US,1,281,"Sugar Land, TX"
@@ -36094,7 +36046,6 @@ US,1,301,"Lonaconing, MD"
 US,1,301,"Leonardtown, MD"
 US,1,301,"Oxon Hill, MD"
 US,1,301,"Upper Marlboro, MD"
-US,1,301,"Columbia, MD"
 US,1,301,"Hancock, MD"
 US,1,301,"Frostburg, MD"
 US,1,301,"California, MD"
@@ -36468,7 +36419,6 @@ US,1,314,"St. Louis, MO"
 US,1,314,"Bridgeton, MO"
 US,1,314,"Hazelwood, MO"
 US,1,314,"Florissant, MO"
-US,1,315,New York
 US,1,315,"Syracuse, NY"
 US,1,315,"Adams, NY"
 US,1,315,"Camden, NY"
@@ -36767,15 +36717,11 @@ US,1,321,"Titusville, FL"
 US,1,321,"Merritt Island, FL"
 US,1,321,"Cocoa, FL"
 US,1,321,"Cocoa Beach, FL"
-US,1,321,"Kissimmee, FL"
-US,1,323,California
 US,1,323,"Los Angeles, CA"
-US,1,323,"Beverly Hills, CA"
 US,1,323,"West Hollywood, CA"
 US,1,323,"South Gate, CA"
 US,1,323,"Montebello, CA"
 US,1,324,Florida
-US,1,325,Texas
 US,1,325,"San Angelo, TX"
 US,1,325,"Abilene, TX"
 US,1,325,"Sweetwater, TX"
@@ -36808,7 +36754,6 @@ US,1,325,"Clyde, TX"
 US,1,325,"Merkel, TX"
 US,1,326,Ohio
 US,1,327,Arkansas
-US,1,329,New York
 US,1,330,Ohio
 US,1,330,"Canton, OH"
 US,1,330,"Youngstown, OH"
@@ -37026,12 +36971,8 @@ US,1,337,"Abbeville, LA"
 US,1,337,"Baldwin, LA"
 US,1,337,"Erath, LA"
 US,1,339,Massachusetts
-US,1,341,California
-US,1,346,Texas
-US,1,347,New York
 US,1,347,"Brooklyn, NY"
 US,1,347,"Bronx, NY"
-US,1,350,California
 US,1,351,Massachusetts
 US,1,352,Florida
 US,1,352,"Gainesville, FL"
@@ -37160,7 +37101,6 @@ US,1,360,"Raymond, WA"
 US,1,360,"Point Roberts, WA"
 US,1,360,"Everson, WA"
 US,1,360,"Sumas, WA"
-US,1,361,Texas
 US,1,361,"Victoria, TX"
 US,1,361,"Corpus Christi, TX"
 US,1,361,"Cuero, TX"
@@ -37195,9 +37135,7 @@ US,1,361,"Three Rivers, TX"
 US,1,361,"Hallettsville, TX"
 US,1,361,"Flatonia, TX"
 US,1,361,"Palacios, TX"
-US,1,363,New York
 US,1,364,Kentucky
-US,1,369,California
 US,1,380,Ohio
 US,1,385,Utah
 US,1,386,Florida
@@ -37472,7 +37410,6 @@ US,1,407,"St. Cloud, FL"
 US,1,407,"Winter Garden, FL"
 US,1,407,"Maitland, FL"
 US,1,407,"Lake Buena Vista, FL"
-US,1,408,California
 US,1,408,"San Jose, CA"
 US,1,408,"Sunnyvale, CA"
 US,1,408,"Santa Clara, CA"
@@ -37484,7 +37421,6 @@ US,1,408,"San Martin, CA"
 US,1,408,"Saratoga, CA"
 US,1,408,"Morgan Hill, CA"
 US,1,408,"Gilroy, CA"
-US,1,409,Texas
 US,1,409,"Beaumont, TX"
 US,1,409,"Kountze, TX"
 US,1,409,"Anahuac, TX"
@@ -37636,7 +37572,6 @@ US,1,414,"Wauwatosa, WI"
 US,1,414,"Greendale, WI"
 US,1,414,"Cudahy, WI"
 US,1,414,"Oak Creek, WI"
-US,1,415,California
 US,1,415,"San Francisco, CA"
 US,1,415,"San Rafael, CA"
 US,1,415,"Novato, CA"
@@ -37840,7 +37775,6 @@ US,1,423,"Vonore, TN"
 US,1,423,"Signal Mountain, TN"
 US,1,423,"Jasper, TN"
 US,1,423,"Dunlap, TN"
-US,1,424,California
 US,1,425,Washington State
 US,1,425,"Bellevue, WA"
 US,1,425,"Kirkland, WA"
@@ -37858,8 +37792,6 @@ US,1,425,"Edmonds, WA"
 US,1,425,"Lynnwood, WA"
 US,1,425,"Duvall, WA"
 US,1,425,"North Bend, WA"
-US,1,430,Texas
-US,1,432,Texas
 US,1,432,"Midland, TX"
 US,1,432,"Presidio, TX"
 US,1,432,"Big Spring, TX"
@@ -37996,31 +37928,24 @@ US,1,440,"Sheffield Lake, OH"
 US,1,440,"Ashtabula, OH"
 US,1,440,"Vermilion, OH"
 US,1,440,"Amherst, OH"
-US,1,442,California
 US,1,443,Maryland
 US,1,443,"Towson, MD"
 US,1,443,"Ocean City, MD"
-US,1,443,"Annapolis, MD"
-US,1,443,"Salisbury, MD"
 US,1,443,"Baltimore, MD"
 US,1,443,"Owings Mills, MD"
 US,1,443,"Bel Air, MD"
 US,1,443,"Hanover, MD"
-US,1,445,"Philadelphia, PA"
 US,1,447,Illinois
 US,1,448,Florida
 US,1,458,Oregon
 US,1,463,Indiana
 US,1,464,Illinois
-US,1,469,Texas
-US,1,469,"Dallas, TX"
 US,1,469,"Frisco, TX"
 US,1,469,"Plano, TX"
 US,1,469,"McKinney, TX"
 US,1,469,"Cedar Hill, TX"
 US,1,470,Georgia
 US,1,472,North Carolina
-US,1,475,Connecticut
 US,1,478,Georgia
 US,1,478,"Perry, GA"
 US,1,478,"Warner Robins, GA"
@@ -38085,7 +38010,6 @@ US,1,479,"Greenwood, AR"
 US,1,479,"Mulberry, AR"
 US,1,480,Arizona
 US,1,480,"Scottsdale, AZ"
-US,1,480,"Phoenix, AZ"
 US,1,480,"Mesa, AZ"
 US,1,480,"Apache Junction, AZ"
 US,1,480,"Tempe, AZ"
@@ -38094,10 +38018,8 @@ US,1,480,"Chandler, AZ"
 US,1,480,"Fountain Hills, AZ"
 US,1,480,"Queen Creek, AZ"
 US,1,484,Pennsylvania
-US,1,484,"Allentown, PA"
 US,1,484,"Wynnewood, PA"
 US,1,484,"Exton, PA"
-US,1,484,"Bethlehem, PA"
 US,1,501,Arkansas
 US,1,501,"Little Rock, AR"
 US,1,501,"Conway, AR"
@@ -38455,7 +38377,6 @@ US,1,509,"West Richland, WA"
 US,1,509,"Odessa, WA"
 US,1,509,"Winthrop, WA"
 US,1,509,"Twisp, WA"
-US,1,510,California
 US,1,510,"Richmond, CA"
 US,1,510,"Oakland, CA"
 US,1,510,"Hayward, CA"
@@ -38469,7 +38390,6 @@ US,1,510,"Castro Valley, CA"
 US,1,510,"Emeryville, CA"
 US,1,510,"Pinole, CA"
 US,1,510,"Crockett, CA"
-US,1,512,Texas
 US,1,512,"Austin, TX"
 US,1,512,"Round Rock, TX"
 US,1,512,"Smithville, TX"
@@ -38551,7 +38471,6 @@ US,1,515,"Grimes, IA"
 US,1,515,"Waukee, IA"
 US,1,515,"Carlisle, IA"
 US,1,515,"Adel, IA"
-US,1,516,New York
 US,1,516,"Garden City, NY"
 US,1,516,"Uniondale, NY"
 US,1,516,"Farmingdale, NY"
@@ -38623,7 +38542,6 @@ US,1,517,"Jonesville, MI"
 US,1,517,"Stockbridge, MI"
 US,1,517,"Nashville, MI"
 US,1,517,"Lansing Charter Township, MI"
-US,1,518,New York
 US,1,518,"Troy, NY"
 US,1,518,"Albany, NY"
 US,1,518,"Latham, NY"
@@ -38735,7 +38653,6 @@ US,1,520,"Coolidge, AZ"
 US,1,520,"Pearce, AZ"
 US,1,520,"Florence, AZ"
 US,1,520,"Oracle, AZ"
-US,1,530,California
 US,1,530,"Redding, CA"
 US,1,530,"Davis, CA"
 US,1,530,"Chico, CA"
@@ -38951,7 +38868,6 @@ US,1,541,"Harrisburg, OR"
 US,1,541,"Junction City, OR"
 US,1,551,New Jersey
 US,1,557,Missouri
-US,1,559,California
 US,1,559,"Fresno, CA"
 US,1,559,"Hanford, CA"
 US,1,559,"Clovis, CA"
@@ -39001,7 +38917,6 @@ US,1,561,"Delray Beach, FL"
 US,1,561,"Riviera Beach, FL"
 US,1,561,"Pahokee, FL"
 US,1,561,"Belle Glade, FL"
-US,1,562,California
 US,1,562,"Long Beach, CA"
 US,1,562,"Paramount, CA"
 US,1,562,"Downey, CA"
@@ -39146,7 +39061,6 @@ US,1,570,"Factoryville, PA"
 US,1,570,"Mifflinburg, PA"
 US,1,571,Virginia
 US,1,571,"Manassas, VA"
-US,1,571,"Woodbridge, VA"
 US,1,571,"Ashburn, VA"
 US,1,571,"Gainesville, VA"
 US,1,571,"Sterling, VA"
@@ -39379,7 +39293,6 @@ US,1,580,"Valliant, OK"
 US,1,580,"Shattuck, OK"
 US,1,580,"Mooreland, OK"
 US,1,582,Pennsylvania
-US,1,585,New York
 US,1,585,"Rochester, NY"
 US,1,585,"Pittsford, NY"
 US,1,585,"Fairport, NY"
@@ -39736,7 +39649,6 @@ US,1,606,"East Bernstadt, KY"
 US,1,606,"Flemingsburg, KY"
 US,1,606,"Prestonsburg, KY"
 US,1,606,"South Shore, KY"
-US,1,607,New York
 US,1,607,"Binghamton, NY"
 US,1,607,"Endicott, NY"
 US,1,607,"Dundee, NY"
@@ -40146,7 +40058,6 @@ US,1,618,"Johnston City, IL"
 US,1,618,"Carterville, IL"
 US,1,618,"Marion, IL"
 US,1,618,"Goreville, IL"
-US,1,619,California
 US,1,619,"San Diego, CA"
 US,1,619,"Chula Vista, CA"
 US,1,619,"Santee, CA"
@@ -40241,7 +40152,6 @@ US,1,623,"Glendale, AZ"
 US,1,623,"Buckeye, AZ"
 US,1,623,"Peoria, AZ"
 US,1,623,"Sun City, AZ"
-US,1,626,California
 US,1,626,"Pasadena, CA"
 US,1,626,"Arcadia, CA"
 US,1,626,"Alhambra, CA"
@@ -40255,7 +40165,6 @@ US,1,626,"Sierra Madre, CA"
 US,1,626,"South Pasadena, CA"
 US,1,626,"La Puente, CA"
 US,1,626,"West Covina, CA"
-US,1,628,California
 US,1,629,Tennessee
 US,1,630,Illinois
 US,1,630,"Geneva, IL"
@@ -40284,7 +40193,6 @@ US,1,630,"Yorkville, IL"
 US,1,630,"Big Rock, IL"
 US,1,630,"Hinsdale, IL"
 US,1,630,"Winfield, IL"
-US,1,631,New York
 US,1,631,"Farmingdale, NY"
 US,1,631,"Southampton, NY"
 US,1,631,"Bay Shore, NY"
@@ -40404,8 +40312,6 @@ US,1,641,"Albia, IA"
 US,1,641,"Riceville, IA"
 US,1,645,Florida
 US,1,646,"New York, NY"
-US,1,646,New York
-US,1,650,California
 US,1,650,"Redwood City, CA"
 US,1,650,"San Mateo, CA"
 US,1,650,"Mountain View, CA"
@@ -40436,7 +40342,6 @@ US,1,651,"Wabasha, MN"
 US,1,651,"North Branch, MN"
 US,1,651,"Goodhue, MN"
 US,1,656,Florida
-US,1,657,California
 US,1,659,Alabama
 US,1,659,"Bessemer, AL"
 US,1,659,"Guin, AL"
@@ -40498,7 +40403,6 @@ US,1,660,"Marshall, MO"
 US,1,660,"Boonville, MO"
 US,1,660,"Clinton, MO"
 US,1,660,"Unionville, MO"
-US,1,661,California
 US,1,661,"Bakersfield, CA"
 US,1,661,"Lancaster, CA"
 US,1,661,"Frazier Park, CA"
@@ -40587,7 +40491,6 @@ US,1,662,"Olive Branch, MS"
 US,1,662,"Nettleton, MS"
 US,1,662,"Bruce, MS"
 US,1,667,Maryland
-US,1,669,California
 US,1,678,Georgia
 US,1,678,"Atlanta, GA"
 US,1,678,"Marietta, GA"
@@ -40601,9 +40504,7 @@ US,1,678,"Snellville, GA"
 US,1,678,"Roswell, GA"
 US,1,678,"Dallas, GA"
 US,1,678,"Peachtree City, GA"
-US,1,678,"Conyers, GA"
 US,1,678,"Duluth, GA"
-US,1,678,"Norcross, GA"
 US,1,678,"Morrow, GA"
 US,1,678,"Newnan, GA"
 US,1,678,"Winder, GA"
@@ -40619,10 +40520,7 @@ US,1,678,"Douglasville, GA"
 US,1,678,"Cartersville, GA"
 US,1,678,"Fayetteville, GA"
 US,1,678,"Villa Rica, GA"
-US,1,680,New York
 US,1,681,West Virginia
-US,1,682,Texas
-US,1,682,"Fort Worth, TX"
 US,1,682,"Mansfield, TX"
 US,1,686,Virginia
 US,1,689,Florida
@@ -40833,7 +40731,6 @@ US,1,706,"Dahlonega, GA"
 US,1,706,"Helen, GA"
 US,1,706,"Hiawassee, GA"
 US,1,706,"Ringgold, GA"
-US,1,707,California
 US,1,707,"Napa, CA"
 US,1,707,"Fairfield, CA"
 US,1,707,"Santa Rosa, CA"
@@ -40987,7 +40884,6 @@ US,1,713,"Houston, TX"
 US,1,713,"Pearland, TX"
 US,1,713,"Pasadena, TX"
 US,1,713,"Louisiana Street, Houston, TX"
-US,1,714,California
 US,1,714,"Huntington Beach, CA"
 US,1,714,"Orange, CA"
 US,1,714,"Anaheim, CA"
@@ -41129,7 +41025,6 @@ US,1,715,"Mondovi, WI"
 US,1,715,"Colfax, WI"
 US,1,715,"Independence, WI"
 US,1,715,"Turtle Lake, WI"
-US,1,716,New York
 US,1,716,"Buffalo, NY"
 US,1,716,"Cattaraugus, NY"
 US,1,716,"Wehrle Drive, Buffalo, NY"
@@ -41316,11 +41211,9 @@ US,1,719,"South Fork, CO"
 US,1,720,Colorado
 US,1,720,"Denver, CO"
 US,1,720,"Aurora, CO"
-US,1,720,"Boulder, CO"
 US,1,720,"Highlands Ranch, CO"
 US,1,720,"Littleton, CO"
 US,1,720,"Broomfield, CO"
-US,1,720,"Longmont, CO"
 US,1,720,"Brighton, CO"
 US,1,720,"Castle Rock, CO"
 US,1,720,"Parker, CO"
@@ -41524,8 +41417,6 @@ US,1,734,"Erie, MI"
 US,1,734,"Lambertville, MI"
 US,1,734,"Pinckney, MI"
 US,1,734,"Romulus, MI"
-US,1,737,Texas
-US,1,738,California
 US,1,740,Ohio
 US,1,740,"Marion, OH"
 US,1,740,"Thornville, OH"
@@ -41615,7 +41506,6 @@ US,1,740,"Beverly, OH"
 US,1,740,"Pomeroy, OH"
 US,1,740,"Frankfort, OH"
 US,1,743,North Carolina
-US,1,747,California
 US,1,748,Colorado
 US,1,754,Florida
 US,1,757,Virginia
@@ -41640,7 +41530,6 @@ US,1,757,"Parksley, VA"
 US,1,757,"Yorktown, VA"
 US,1,757,"Poquoson, VA"
 US,1,757,"Wakefield, VA"
-US,1,760,California
 US,1,760,"Escondido, CA"
 US,1,760,"Cathedral City, CA"
 US,1,760,"Yucca Valley, CA"
@@ -41866,7 +41755,6 @@ US,1,775,"Incline Village, NV"
 US,1,775,"Virginia City, NV"
 US,1,775,"Hawthorne, NV"
 US,1,779,Illinois
-US,1,779,"Rockford, IL"
 US,1,781,Massachusetts
 US,1,781,"Lynn, MA"
 US,1,781,"Waltham, MA"
@@ -42162,7 +42050,6 @@ US,1,804,"Waverly, VA"
 US,1,804,"West Point, VA"
 US,1,804,"Montpelier, VA"
 US,1,804,"Quinton, VA"
-US,1,805,California
 US,1,805,"Atascadero, CA"
 US,1,805,"Thousand Oaks, CA"
 US,1,805,"San Luis Obispo, CA"
@@ -42194,7 +42081,6 @@ US,1,805,"Pismo Beach, CA"
 US,1,805,"Cambria, CA"
 US,1,805,"Nipomo, CA"
 US,1,805,"Cayucos, CA"
-US,1,806,Texas
 US,1,806,"Amarillo, TX"
 US,1,806,"Lubbock, TX"
 US,1,806,"Dalhart, TX"
@@ -42609,7 +42495,6 @@ US,1,816,"Richmond, MO"
 US,1,816,"Peculiar, MO"
 US,1,816,"Grain Valley, MO"
 US,1,816,"Platte City, MO"
-US,1,817,Texas
 US,1,817,"Arlington, TX"
 US,1,817,"Fort Worth, TX"
 US,1,817,"Mansfield, TX"
@@ -42631,7 +42516,6 @@ US,1,817,"Rhome, TX"
 US,1,817,"Alvarado, TX"
 US,1,817,"Central Drive, Bedford, TX"
 US,1,817,"Grandview, TX"
-US,1,818,California
 US,1,818,"Glendale, CA"
 US,1,818,"Van Nuys, CA"
 US,1,818,"Burbank, CA"
@@ -42645,7 +42529,6 @@ US,1,818,"Pacoima, CA"
 US,1,818,"Agoura Hills, CA"
 US,1,818,"Woodland Hills, CA"
 US,1,818,"Northridge, CA"
-US,1,820,California
 US,1,821,South Carolina
 US,1,826,Virginia
 US,1,828,North Carolina
@@ -42702,7 +42585,6 @@ US,1,828,"Columbus, NC"
 US,1,828,"Valdese, NC"
 US,1,828,"Banner Elk, NC"
 US,1,828,"Maggie Valley, NC"
-US,1,830,Texas
 US,1,830,"New Braunfels, TX"
 US,1,830,"Floresville, TX"
 US,1,830,"Leakey, TX"
@@ -42747,7 +42629,6 @@ US,1,830,"Utopia, TX"
 US,1,830,"Fredericksburg, TX"
 US,1,830,"Comfort, TX"
 US,1,830,"Stockdale, TX"
-US,1,831,California
 US,1,831,"Santa Cruz, CA"
 US,1,831,"Monterey, CA"
 US,1,831,"Salinas, CA"
@@ -42769,18 +42650,13 @@ US,1,831,"Gonzales, CA"
 US,1,831,"Soledad, CA"
 US,1,831,"Watsonville, CA"
 US,1,831,"Aromas, CA"
-US,1,832,Texas
 US,1,832,"Houston, TX"
-US,1,832,"Spring, TX"
 US,1,832,"Magnolia, TX"
 US,1,832,"Humble, TX"
-US,1,832,"Katy, TX"
 US,1,832,"Pearland, TX"
 US,1,832,"League City, TX"
 US,1,835,Pennsylvania
-US,1,838,New York
 US,1,839,South Carolina
-US,1,840,California
 US,1,843,South Carolina
 US,1,843,"Florence, SC"
 US,1,843,"North Charleston, SC"
@@ -42831,7 +42707,6 @@ US,1,843,"Saint Helena Island, SC"
 US,1,843,"Edisto Island, SC"
 US,1,843,"Isle of Palms, SC"
 US,1,843,"Hollywood, SC"
-US,1,845,New York
 US,1,845,"Newburgh, NY"
 US,1,845,"Carmel, NY"
 US,1,845,"Hyde Park, NY"
@@ -43020,8 +42895,6 @@ US,1,856,"Bellmawr, NJ"
 US,1,856,"Salem, NJ"
 US,1,856,"Runnemede, NJ"
 US,1,857,Massachusetts
-US,1,857,"Boston, MA"
-US,1,858,California
 US,1,858,"San Diego, CA"
 US,1,858,"Poway, CA"
 US,1,858,"La Jolla, CA"
@@ -43060,7 +42933,6 @@ US,1,859,"Versailles, KY"
 US,1,859,"Nicholasville, KY"
 US,1,859,"Berea, KY"
 US,1,859,"Paris, KY"
-US,1,860,Connecticut
 US,1,860,"Hartford, CT"
 US,1,860,"New Milford, CT"
 US,1,860,"New Britain, CT"
@@ -43320,7 +43192,6 @@ US,1,901,"Somerville, TN"
 US,1,901,"Covington, TN"
 US,1,901,"Arlington, TN"
 US,1,901,"Millington, TN"
-US,1,903,Texas
 US,1,903,"Longview, TX"
 US,1,903,"Texarkana, TX"
 US,1,903,"Buffalo, TX"
@@ -43509,9 +43380,7 @@ US,1,908,"Long Valley, NJ"
 US,1,908,"Chester Borough, NJ"
 US,1,908,"Milford, NJ"
 US,1,908,"Frenchtown, NJ"
-US,1,909,California
 US,1,909,"San Bernardino, CA"
-US,1,909,"Riverside, CA"
 US,1,909,"San Dimas, CA"
 US,1,909,"Redlands, CA"
 US,1,909,"Lake Arrowhead, CA"
@@ -43659,7 +43528,6 @@ US,1,913,"Mound City, KS"
 US,1,913,"Louisburg, KS"
 US,1,913,"Tonganoxie, KS"
 US,1,913,"Gardner, KS"
-US,1,914,New York
 US,1,914,"Yonkers, NY"
 US,1,914,"Katonah, NY"
 US,1,914,"Bedford, NY"
@@ -43690,12 +43558,10 @@ US,1,914,"Larchmont, NY"
 US,1,914,"Harrison, NY"
 US,1,914,"Rye, NY"
 US,1,914,"Ossining, NY"
-US,1,915,Texas
 US,1,915,"El Paso, TX"
 US,1,915,"Fabens, TX"
 US,1,915,"Canutillo, TX"
 US,1,915,"Anthony, TX"
-US,1,916,California
 US,1,916,"Sacramento, CA"
 US,1,916,"West Sacramento, CA"
 US,1,916,"Citrus Heights, CA"
@@ -43716,7 +43582,6 @@ US,1,916,"Isleton, CA"
 US,1,916,"Fair Oaks, CA"
 US,1,916,"Orangevale, CA"
 US,1,916,"Rio Linda, CA"
-US,1,917,New York
 US,1,918,Oklahoma
 US,1,918,"Tulsa, OK"
 US,1,918,"Muskogee, OK"
@@ -43898,7 +43763,6 @@ US,1,920,"New London, WI"
 US,1,920,"Black Creek, WI"
 US,1,920,"Rio, WI"
 US,1,920,"Random Lake, WI"
-US,1,925,California
 US,1,925,"Concord, CA"
 US,1,925,"Walnut Creek, CA"
 US,1,925,"Pleasanton, CA"
@@ -43959,7 +43823,6 @@ US,1,928,"Salome, AZ"
 US,1,928,"Clifton, AZ"
 US,1,928,"Window Rock, AZ"
 US,1,928,"Quartzsite, AZ"
-US,1,929,New York
 US,1,930,Indiana
 US,1,931,Tennessee
 US,1,931,"Spring Hill, TN"
@@ -44009,7 +43872,6 @@ US,1,931,"Monteagle, TN"
 US,1,931,"Spencer, TN"
 US,1,931,"Winchester, TN"
 US,1,934,"New York, NY"
-US,1,936,Texas
 US,1,936,"Conroe, TX"
 US,1,936,"Timpson, TX"
 US,1,936,"Dayton, TX"
@@ -44096,7 +43958,6 @@ US,1,937,"Vandalia, OH"
 US,1,937,"Lewisburg, OH"
 US,1,937,"Greenfield, OH"
 US,1,938,Alabama
-US,1,940,Texas
 US,1,940,"Denton, TX"
 US,1,940,"Wichita Falls, TX"
 US,1,940,"Mineral Wells, TX"
@@ -44144,10 +44005,8 @@ US,1,941,"Palmetto, FL"
 US,1,941,"Parrish, FL"
 US,1,941,"Boca Grande, FL"
 US,1,943,Georgia
-US,1,945,Texas
 US,1,947,Michigan
 US,1,948,Virginia
-US,1,949,California
 US,1,949,"Irvine, CA"
 US,1,949,"Laguna Niguel, CA"
 US,1,949,"Newport Beach, CA"
@@ -44157,7 +44016,6 @@ US,1,949,"Laguna Beach, CA"
 US,1,949,"Aliso Viejo, CA"
 US,1,949,"Laguna Hills, CA"
 US,1,949,"Costa Mesa, CA"
-US,1,951,California
 US,1,951,"Corona, CA"
 US,1,951,"Riverside, CA"
 US,1,951,"Temecula, CA"
@@ -44174,7 +44032,6 @@ US,1,951,"Anza, CA"
 US,1,951,"Beaumont, CA"
 US,1,951,"Banning, CA"
 US,1,952,Minnesota
-US,1,952,"Minneapolis, MN"
 US,1,952,"Shakopee, MN"
 US,1,952,"Chaska, MN"
 US,1,952,"Apple Valley, MN"
@@ -44209,7 +44066,6 @@ US,1,954,"Davie, FL"
 US,1,954,"Hallandale Beach, FL"
 US,1,954,"Plantation, FL"
 US,1,954,"Tamarac, FL"
-US,1,956,Texas
 US,1,956,"Laredo, TX"
 US,1,956,"McAllen, TX"
 US,1,956,"Los Fresnos, TX"
@@ -44230,7 +44086,6 @@ US,1,956,"La Feria, TX"
 US,1,956,"Hidalgo, TX"
 US,1,956,"Roma, TX"
 US,1,956,"Port Isabel, TX"
-US,1,959,Connecticut
 US,1,970,Colorado
 US,1,970,"Fort Collins, CO"
 US,1,970,"Grand Junction, CO"
@@ -44307,8 +44162,6 @@ US,1,970,"Basalt, CO"
 US,1,970,"Lake City, CO"
 US,1,970,"New Castle, CO"
 US,1,971,Oregon
-US,1,971,"Portland, OR"
-US,1,972,Texas
 US,1,972,"Dallas, TX"
 US,1,972,"Irving, TX"
 US,1,972,"Lewisville, TX"
@@ -44446,7 +44299,6 @@ US,1,978,"Hubbardston, MA"
 US,1,978,"Templeton, MA"
 US,1,978,"Rowley, MA"
 US,1,978,"Dracut, MA"
-US,1,979,Texas
 US,1,979,"College Station, TX"
 US,1,979,"Bryan, TX"
 US,1,979,"Freeport, TX"
