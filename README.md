@@ -105,4 +105,4 @@ Codes are written without the trunk prefix: Frankfurt is `69`, dialled `069` ins
 
 Apache License 2.0, see [LICENSE](LICENSE) and [NOTICE](NOTICE). The data is derived from [Google libphonenumber](https://github.com/google/libphonenumber). Use it in any project, including commercial ones; a link to [prefixkit.com](https://prefixkit.com/) is appreciated.
 
-Generated 2026-11-30.
+Generated 2026-12-04.
